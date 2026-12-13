@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archil-research-notebook"
+version = "0.1.0"
+description = "A research agent whose notebook lives on an Archil disk; sandboxes are disposable hands."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["archil"]
+
+[project.scripts]
+notebook = "notebook_agent.cli:main"
+
+[tool.setuptools]
+packages = ["notebook_agent"]
